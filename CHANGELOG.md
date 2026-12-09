@@ -1,4 +1,11 @@
-# Changelog — SheetDiff
+# Changelog — SheetDiff: XLSX Editor & Diff
+
+## [1.0.3] - 2026-12-10
+- Updated Marketplace title to **SheetDiff: XLSX Editor & Diff**.
+- Synced 14-day free trial messaging across UI and documentation.
+
+## [1.0.2] - 2026-12-09
+- Zero-warning compatibility across IntelliJ Platform 2024.3 – 2026.1+ (`ActionUtil.performAction` with 2024.3 fallback).
 
 ## [0.1.0] - 2026-12-09
 ### Added
