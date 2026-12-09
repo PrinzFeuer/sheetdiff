@@ -18,4 +18,4 @@ When Pro licensing is enabled, license validation is handled solely by JetBrains
 If you voluntarily open an issue on GitHub or send a support email, we only use the information you provide to respond to your request. Please do not attach confidential spreadsheets or personal data to public GitHub issues.
 
 ## 5. Contact
-For privacy inquiries, open an issue or contact the maintainer listed on the JetBrains Marketplace vendor page.
+For privacy inquiries, open an issue on GitHub or email **volker@bugl.tech**.
