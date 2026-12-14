@@ -59,6 +59,13 @@
       background: var(--card);
     }
     .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .hero-img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-bottom: 32px;
+      display: block;
+    }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-bottom: 36px; }
     .card {
       background: var(--card);
@@ -84,13 +91,15 @@
 <body>
   <div class="wrap">
     <span class="badge">JetBrains IDEs · 100% Local · Zero Telemetry</span>
-    <h1>SheetDiff</h1>
+    <h1>SheetDiff: XLSX Editor &amp; Diff</h1>
     <p class="lead">Review, losslessly edit, and structurally Git-diff <code>.xlsx</code>, <code>.xlsm</code>, and <code>.xls</code> workbooks like source code — without ever hijacking your <code>.csv</code> files.</p>
     <div class="actions">
-      <a class="btn primary" href="https://github.com/PrinzFeuer/sheetdiff">GitHub Repository &amp; Issues</a>
+      <a class="btn primary" href="https://plugins.jetbrains.com/plugin/37205">Install from JetBrains Marketplace</a>
+      <a class="btn" href="https://github.com/PrinzFeuer/sheetdiff">GitHub &amp; Issues</a>
       <a class="btn" href="https://github.com/PrinzFeuer/sheetdiff/blob/main/PRIVACY.md">Privacy Policy</a>
       <a class="btn" href="https://github.com/PrinzFeuer/sheetdiff/blob/main/EULA.md">EULA</a>
     </div>
+    <img class="hero-img" src="./screenshots/01_structural_git_diff_dark.png" alt="SheetDiff Structural Excel Git Diff">
     <div class="grid">
       <div class="card">
         <h3>Structural Git &amp; File Diff</h3>
@@ -106,7 +115,11 @@
       </div>
     </div>
     <footer>
-      <span>SheetDiff for JetBrains IDEs</span>
+      <span>More by PrinzFeuer:</span>
+      <a href="https://plugins.jetbrains.com/plugin/37217">ParquetDiff (Parquet/Avro)</a>
+      <a href="https://plugins.jetbrains.com/plugin/37218">SQLiteDiff (SQLite)</a>
+      <a href="https://plugins.jetbrains.com/plugin/37219">LogStream (Logs/JSONL)</a>
+      <span>·</span>
       <a href="https://github.com/PrinzFeuer/sheetdiff/issues">Issue Tracker</a>
       <a href="https://github.com/PrinzFeuer/sheetdiff/blob/main/PRIVACY.md">Privacy Policy</a>
       <a href="https://github.com/PrinzFeuer/sheetdiff/blob/main/EULA.md">EULA</a>

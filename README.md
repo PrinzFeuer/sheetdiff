@@ -1,8 +1,16 @@
-# SheetDiff for JetBrains IDEs
+# SheetDiff: XLSX Editor & Diff
+
+[![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/37205?label=JetBrains%20Marketplace&color=22a06b)](https://plugins.jetbrains.com/plugin/37205)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/37205?label=Downloads)](https://plugins.jetbrains.com/plugin/37205)
+[![Rating](https://img.shields.io/jetbrains/plugin/r/rating/37205?label=Rating)](https://plugins.jetbrains.com/plugin/37205)
+
+**[Install from JetBrains Marketplace →](https://plugins.jetbrains.com/plugin/37205)**
 
 **View, losslessly edit, and structurally Git-diff Excel workbooks (`.xlsx`, `.xlsm`, `.xls`) directly inside IntelliJ IDEA, PyCharm, WebStorm, Rider, DataGrip, PhpStorm, and GoLand.**
 
 100% local · Zero telemetry · Never touches your `.csv` file associations.
+
+![SheetDiff Structural Git Diff](./docs/screenshots/01_structural_git_diff_dark.png)
 
 ---
 
@@ -48,7 +56,7 @@ Developers keep test fixtures, pricing sheets, translation tables, and config wo
 
 ---
 
-## Free vs. Pro
+## Free vs. Pro (14-Day Free Trial Included)
 
 | Feature | Free (Forever, No Popups) | Pro |
 |---|---|---|
@@ -64,8 +72,17 @@ Developers keep test fixtures, pricing sheets, translation tables, and config wo
 
 ## Support & Links
 
+- **JetBrains Marketplace:** [SheetDiff: XLSX Editor & Diff](https://plugins.jetbrains.com/plugin/37205)
+- **Website:** [https://prinzfeuer.github.io/sheetdiff/](https://prinzfeuer.github.io/sheetdiff/)
 - **Report a Bug:** [Open a Bug Report](https://github.com/PrinzFeuer/sheetdiff/issues/new?template=bug_report.md)
 - **Feature Request:** [Request a Feature](https://github.com/PrinzFeuer/sheetdiff/issues/new?template=feature_request.md)
 - **Privacy Policy:** [PRIVACY.md](./PRIVACY.md)
 - **License Agreement (EULA):** [EULA.md](./EULA.md)
 - **Changelog:** [CHANGELOG.md](./CHANGELOG.md)
+
+---
+
+### More JetBrains Plugins by PrinzFeuer
+- **[ParquetDiff: Avro Viewer & SQL](https://plugins.jetbrains.com/plugin/37217)** — Unlimited `.parquet`/`.avro` viewer, DuckDB SQL console & Schema/Row Git diff
+- **[SQLiteDiff: DB Viewer & Editor](https://plugins.jetbrains.com/plugin/37218)** — Zero-config SQLite 3 browser, WAL-safe transactional editor & Schema/Row Git diff
+- **[LogStream: Log & JSONL Viewer](https://plugins.jetbrains.com/plugin/37219)** — Multi-GB `.log`/`.jsonl`/`.ndjson` explorer, Live Tail, Error Grouping & Structural Log Diff
